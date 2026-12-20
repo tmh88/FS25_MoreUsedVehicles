@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="96">
+    <author>TMH-Modding</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>More Used Vehicles</en>
+        <de>Mehr Gebrauchtfahrzeuge</de>
+    </title>
+
+    <description>
+<en>
+<![CDATA[More machines in the shop's used sales list, and they stay listed longer.
+
+Default changes:
+- Up to 25 used offers at once (game: 5)
+- New offers appear much more often (several chances every in-game hour)
+- Offers stay 2 to 4 days (game: about 1 to 1.5 days)
+- Cheaper kit from 5,000 can appear (game: 10,000)
+- Up to 40 machines sold by players can be listed in multiplayer (game: 20)
+- The list is topped up to 10 offers shortly after the save loads
+
+Built for dedicated servers: runs on the server only, once per in-game hour, no per-frame code. New offers reach players through the game's own sale events. Clients just need the mod installed (the server sends it).
+
+Settings: modSettings/FS25_MoreUsedVehicles.xml in the profile folder (server profile on a dedicated server), created with defaults on first start and read once at start-up.]]>
+</en>
+<de>
+<![CDATA[Mehr Maschinen im Gebrauchtmarkt des Shops, die außerdem länger angeboten werden. Für dedizierte Server optimiert: läuft nur auf dem Server, einmal pro Spielstunde. Einstellungen: modSettings/FS25_MoreUsedVehicles.xml.]]>
+</de>
+    </description>
+
+    <iconFilename>icon_moreUsedVehicles.dds</iconFilename>
+    <multiplayer supported="true" />
+
+    <extraSourceFiles>
+        <sourceFile filename="MoreUsedVehicles.lua" />
+    </extraSourceFiles>
+</modDesc>
